@@ -13,7 +13,6 @@
   <g clip-path="url(#card)">
     <rect width="1200" height="320" fill="url(#bg)"/>
     <circle cx="1130" cy="40" r="160" fill="#9B3BFF" opacity="0.08"/>
-    <circle cx="880" cy="330" r="120" fill="#FFAA33" opacity="0.10"/>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="72" y="138" font-size="60" font-weight="700" fill="#F0F3F6">Hi, I'm Eka</text>
