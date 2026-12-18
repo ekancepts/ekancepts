@@ -15,8 +15,8 @@
     <circle cx="1130" cy="40" r="160" fill="#9B3BFF" opacity="0.08"/>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="72" y="138" font-size="60" font-weight="700" fill="#F0F3F6">Hi, I'm Eka</text>
-    <text x="72" y="192" font-size="28" fill="#F0F3F6" opacity="0.85">I build small Mac apps in Swift.</text>
+    <text x="72" y="138" font-size="60" font-weight="700" fill="#F0F3F6">Hi, I'm mE</text>
+    <text x="72" y="192" font-size="28" fill="#F0F3F6" opacity="0.85">I make the mE apps: small tools I wanted for myself.</text>
     <text x="72" y="244" font-size="20" fill="#9AA4B2" letter-spacing="0.5">HYDERABAD  ·  EKANCEPTS.COM</text>
   </g>
   <g transform="translate(905 80)">
