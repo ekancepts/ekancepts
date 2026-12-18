@@ -1,10 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/emblem-dark.png">
-    <img alt="mE·ka emblem: a vine-covered E with a bookshelf and a reader" src="assets/emblem-light.png" width="280">
-  </picture>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img alt="Hi, I'm mE. I make small tools I wanted for myself." src="assets/banner-light.svg" width="100%">
